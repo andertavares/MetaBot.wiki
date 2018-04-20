@@ -21,6 +21,7 @@ For the items below, install and configuration instructions are given on this pa
 - Install a python distribution (I recommend Enthought Canopy: https://store.enthought.com/downloads/ because it already comes with easy_install)
 - Open a console with admin privileges and type `easy_install winshell`
 - Go to `c:\software\BWAPI3.7.4` and type `python install.py`. The setup will ask you for the location of Starcraft.exe and copy appropriated files there.
+- After installing BWAPI, go to your starcraft folder and enter a folder called `bwapi-data`. Create two new folders inside it and name them `read` and `write`
 
 ## Visual Studio(s)
 - Install Visual C++ 2008 with Service Pack 1 (dowload link: http://download.microsoft.com/download/E/8/E/E8EEB394-7F42-4963-A2D8-29559B738298/VS2008ExpressWithSP1ENUX1504728.iso). Code won't build without Service Pack 1.
@@ -62,6 +63,9 @@ Check the BWAPI_DIR variable, one common mistake is mispell the folder's name as
 
 ### "Project file contains ToolsVersion="15.0" [...]"
 The project file has been updated to the latest version of Visual Studio (2017). One easy way to solve it is by downloading the project files again at [releases](../releases).
+
+### Game crashing on match start?
+Remember to copy the contents of `METABOT_DIR/config` to `STARCRAFT_DIR/bwapi-data/AI` so the compiled file can access those informations.
 
 ### Problems installing BWAPI?
 You can manually install BWAPI by moving the contents of BWAPI_DIR/WINDOWS to the C:/Windows folder and the contents of BWAPI_DIR/Starcraft to your Starcraft folder.
