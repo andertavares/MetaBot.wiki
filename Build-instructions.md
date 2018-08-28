@@ -56,7 +56,7 @@ On Windows 7, the procedure is as follows:
 - Hit "build" (Menu Build->Build solultion or hit F7) and wait for some (a lot) time and warnings...
 - At the end, MetaBot.dll is available at MetaBot/Release.
 
-## Common Problems
+# Common Problems
 
 ### "Visual Studio can't find the library BWAPI.h [...]"
 Check the BWAPI_DIR variable, one common mistake is mispell the folder's name as "BWAPI 3.7.4" (with space)
@@ -69,3 +69,13 @@ Remember to copy the contents of `METABOT_DIR/config` to `STARCRAFT_DIR/bwapi-da
 
 ### Problems installing BWAPI?
 You can manually install BWAPI by moving the contents of BWAPI_DIR/WINDOWS to the C:/Windows folder and the contents of BWAPI_DIR/Starcraft to your Starcraft folder.
+
+### Visual Studio 2017 cannot find standard headers
+You must install `Windows Universal CRT SDK`. Follow the steps:
+- On the menu, select: Tools -> Get tools and features
+- Choose the "Individual components" tab
+- Install `Windows Universal CRT SDK` (in portuguese it is `SDK do CRT Universal do Windows`)
+
+(does not solve all errors...)
+
+Source: https://stackoverflow.com/a/42778079
