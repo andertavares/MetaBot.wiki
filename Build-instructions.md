@@ -71,11 +71,14 @@ Remember to copy the contents of `METABOT_DIR/config` to `STARCRAFT_DIR/bwapi-da
 You can manually install BWAPI by moving the contents of BWAPI_DIR/WINDOWS to the C:/Windows folder and the contents of BWAPI_DIR/Starcraft to your Starcraft folder.
 
 ### Visual Studio 2017 cannot find standard headers
-You must install `Windows Universal CRT SDK`. Follow the steps:
+Try these two choices (#2 seems to be the one that actually worked):
+1) You must install `Windows Universal CRT SDK` (from https://stackoverflow.com/a/42778079). Follow the steps:
 - On the menu, select: Tools -> Get tools and features
 - Choose the "Individual components" tab
 - Install `Windows Universal CRT SDK` (in portuguese it is `SDK do CRT Universal do Windows`)
 
-(does not solve all errors...)
+2) Reopen the project and select a proper Windows SDK
+- Delete the hidden `.vs` dir inside `METABOT_DIR`
+- Open MetaBot.sln with VS2017
+- When the "Review solution actions" window appear, select the Windows SDK version as `10.0.[lots-of-numbers]` and the Platform toolset as `No Upgrade`
 
-Source: https://stackoverflow.com/a/42778079
