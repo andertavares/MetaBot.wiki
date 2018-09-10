@@ -37,4 +37,4 @@ V[s, o] <- (1-alpha) * V[s, o] + alpha * result
 where V[s, o] is the value of strategy 's' against opponent 'o', alpha (0 <= alpha <= 1) is the learning rate and result is -1 for defeat and +1 for victory. This is the famous Q-learning update rule and it is suitable here because it values recent results more than old ones and copes with noisy samples. Thus, if a previously victorious strategy starts losing against a specific opponent, we are able to detect it quickly and switch to another strategy.
 
 ## References
-[1] Tavares, Azpúrua, Santos, Chaimowicz. Rock, Paper, StarCraft: Strategy Selection in Real-Time Strategy Games. To appear in: AIIDE 2016.
+[1] Tavares, Azpúrua, Santos, Chaimowicz. Rock, Paper, StarCraft: Strategy Selection in Real-Time Strategy Games. In: AIIDE 2016.
