@@ -82,5 +82,27 @@ On Windows 7, the procedure is as follows:
 
 
 ## Common Problems
-[under construction]
+### "LNK2001: unresolved external symbol[...]"
+The project is probably not being built as a `Release` with `Visual Studio 2008(v90)`. Go on `Project->Properties` and change Configuration to `Release` and `Plataform Toolset` on the `General` tab to `Visual Studio 2008(v90)`.
+
+### "Visual Studio can't find the library BWAPI.h [...]"
+Check the BWAPI_DIR variable, one common mistake is mispell the folder's name as "BWAPI 3.7.4" (with space)
+
+### "Project file contains ToolsVersion="15.0" [...]"
+The project file has been updated to the latest version of Visual Studio (2017). One easy way to solve it is by downloading the project files again at [releases](../releases).
+
+### Game crashing on match start?
+Remember to copy the contents of `METABOT_DIR/config` to `STARCRAFT_DIR/bwapi-data/AI` so the compiled file can access those informations.
+
+### Visual Studio 2017 cannot find standard headers
+Try these two choices (#2 seems to be the one that actually worked):
+1) You must install `Windows Universal CRT SDK` (from https://stackoverflow.com/a/42778079). Follow the steps:
+- On the menu, select: Tools -> Get tools and features
+- Choose the "Individual components" tab
+- Install `Windows Universal CRT SDK` (in portuguese it is `SDK do CRT Universal do Windows`)
+
+2) Reopen the project and select a proper Windows SDK
+- Delete the hidden `.vs` dir inside `METABOT_DIR`
+- Open MetaBot.sln with VS2017
+- When the "Review solution actions" window appear, select the Windows SDK version as `10.0.[lots-of-numbers]` and the Platform toolset as `No Upgrade`
 
