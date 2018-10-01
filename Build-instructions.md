@@ -53,6 +53,22 @@ On Windows 7, the procedure is as follows:
 - Build the solution using `Competition` configuration.
 - The resulting binary will be located in `SKYNET_DIR/src/Competition/Skynet.dll`.
 
+### Xelnaga
+- Download Xelnaga's code from [here](https://www.cs.mun.ca/~dchurchill/starcraftaicomp/2015/bots/Xelnaga.zip)
+- Extract the file anywhere.
+- Open the `src` folder and open `Xelnaga.sln` with Visual Studio 2017
+- Click `OK` for a `One-way Upgrade`
+- Go on `Project->Properties`
+- Change `Plataform Toolset` on  the `General` tab to `Visual Studio 2008(v90)`
+- Go on `Build` and click `Build Xelnaga`
+- At the end, `Xelnaga.dll` will be available on `Xelnaga/src/Release`
+
+### Ximp
+- Download Ximp's code from [here](https://www.cs.mun.ca/~dchurchill/starcraftaicomp/2015/bots/Ximp.zip)
+- Extract the file anywhere.
+- Open the `source\ximp` folder and open `Ximp.sln` with Visual Studio 2017
+- On the pop-up message that will appear, change the `Platform toolset` option to `No upgrade` and hit `OK`
+- ???
 
 ## Compiling MetaBot
 [under construction]
