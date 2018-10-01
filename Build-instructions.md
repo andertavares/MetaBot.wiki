@@ -24,7 +24,7 @@ For the items below, install and configuration instructions are given on this pa
 - Download and install Visual C++ 2010 - link [here](https://download.microsoft.com/download/1/D/9/1D9A6C0E-FC89-43EE-9658-B9F0E3A76983/vc_web.exe)
 
 
-- Download and install Visual Studio 2017 - link [here](https://visualstudio.microsoft.com/pt-br/downloads/?rr=https%3A%2F%2Fwww.google.com%2F) (Dont select any workloads while installing. We'll install them when necessary)
+- Download and install Visual Studio 2017 - link [here](https://visualstudio.microsoft.com/pt-br/downloads/?rr=https%3A%2F%2Fwww.google.com%2F) (Select only `Desktop development with C++` as a workload and hit `Install`)
 
 All three versions are required for building it because the code can only be compiled through VC++ 2008's toolset due to portability issues and VC++2010 is what allow us to use this toolset on Visual Studio 2017.
 
@@ -71,7 +71,16 @@ On Windows 7, the procedure is as follows:
 - ???
 
 ## Compiling MetaBot
-[under construction]
+- Get MetaBot's code through the command "git clone https://github.com/andertavares/MetaBot/" on Git
+- Initialize the submodule through the command "git submodule init" and update it with "git submodule update"
+- Go to `METABOT_DIR/MetaBot/` and open MetaBot.sln in Visual Studio 2012. METABOT_DIR is where you cloned or unpacked MetaBot's sources.
+- If Visual Studio prompts you about updating project files, select "Don't update"
+- Make sure all projects will be built with VC++2008 (v90) toolset
+- Set the configuration to 'Release'
+- Hit "build" (Menu Build->Build solultion or hit F7) and wait for some (a lot) time and warnings...
+- At the end, MetaBot.dll is available at MetaBot/Release.
+
+
 ## Common Problems
 [under construction]
 
