@@ -1,8 +1,8 @@
-Welcome to MegaBot wiki!
+Welcome to MetaBot wiki!
 
 # What is MetaBot?
 
-MetaBot is a proof-of-concept StarCraft bot to test strategy selection. For MetaBot, strategy means the incorporation of the behavior of another bot to play a game. So far, MegaBot can choose between 2015 versions of Skynet, Xelnaga and NUSBot.
+MetaBot is a proof-of-concept StarCraft bot to test strategy selection. For MetaBot, strategy means the incorporation of the behavior of another bot to play a game. MetaBot can choose any BWAPI 3.7.4 bot with an available DLL. So far it was tested with the 2015 versions of Skynet, Xelnaga and NUSBot.
 
 ## Strategy selection in StarCraft
 
