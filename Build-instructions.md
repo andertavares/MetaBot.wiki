@@ -47,7 +47,7 @@ On Windows 7, the procedure is as follows:
 
 ## Compiling sub-bots
 ### Skynet
-- Get Skynet from here: http://www.cs.mun.ca/~dchurchill/starcraftaicomp/2015/bots/Skynet.zip and extract it. We'll name thedestination directory `SKYNET_DIR`.
+- Get Skynet from [here](http://www.cs.mun.ca/~dchurchill/starcraftaicomp/2015/bots/Skynet.zip) and extract it. We'll name the destination directory `SKYNET_DIR`.
 - Go to `SKYNET_DIR/src`. Extract the contents of `Skynet_src.zip` to `SKYNET_DIR/src`. A new directory named `Skynet` should appear. Enter it.
 - Open Skynet.sln in Visual C++ 2008 with SP1.
 - Build the solution using `Competition` configuration.
@@ -66,15 +66,16 @@ On Windows 7, the procedure is as follows:
 ### Ximp
 - Download Ximp's code from [here](https://www.cs.mun.ca/~dchurchill/starcraftaicomp/2015/bots/Ximp.zip)
 - Extract the file anywhere.
-- Open the `source\ximp` folder and open `Ximp.sln` with Visual Studio 2017
-- On the pop-up message that will appear, change the `Platform toolset` option to `No upgrade` and hit `OK`
-- ???
+- Copy the folder `source/ximp/Ximp` to your `BWAPI_DIR` folder (where you extracted the `BWAPI3.7.4.zip` file).
+- Open `Ximp.sln`inside the folder with Visual C++ 2008 with SP1.
+- Change the configuration to `Release` and hit `build` (or F7).
+- In the end, `Ximp.dll` will be available on the `Release` folder.
 
 ## Compiling MetaBot
 - Get MetaBot's code through the command "git clone https://github.com/andertavares/MetaBot/" on Git
 - Initialize the submodule through the command "git submodule init" and update it with "git submodule update"
 - Go to `METABOT_DIR/MetaBot/` and open MetaBot.sln in Visual Studio 2012. METABOT_DIR is where you cloned or unpacked MetaBot's sources.
-- If Visual Studio prompts you about updating project files, select "Don't update"
+- On the pop-up message that will appear, change the `Platform toolset` option to `No upgrade` and hit `OK`
 - Make sure all projects will be built with VC++2008 (v90) toolset
 - Set the configuration to 'Release'
 - Hit "build" (Menu Build->Build solultion or hit F7) and wait for some (a lot) time and warnings...
