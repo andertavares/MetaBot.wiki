@@ -45,9 +45,16 @@ On Windows 7, the procedure is as follows:
 - In "System variables" click "New"
 - Set the name and value as indicated (e.g.: name: `BWAPI_DIR` / value: `c:\software\BWAPI3.7.4`)
 
-##Compiling sub-bots
-[under construction]
-## Compiling the code
+## Compiling sub-bots
+### Skynet
+- Get Skynet from here: http://www.cs.mun.ca/~dchurchill/starcraftaicomp/2015/bots/Skynet.zip and extract it. We'll name thedestination directory `SKYNET_DIR`.
+- Go to `SKYNET_DIR/src`. Extract the contents of `Skynet_src.zip` to `SKYNET_DIR/src`. A new directory named `Skynet` should appear. Enter it.
+- Open Skynet.sln in Visual C++ 2008 with SP1.
+- Build the solution using `Competition` configuration.
+- The resulting binary will be located in `SKYNET_DIR/src/Competition/Skynet.dll`.
+
+
+## Compiling MetaBot
 [under construction]
 ## Common Problems
 [under construction]
