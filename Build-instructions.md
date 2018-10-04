@@ -74,12 +74,12 @@ On Windows 7, the procedure is as follows:
 ## Compiling MetaBot
 - Get MetaBot's code through the command "git clone https://github.com/andertavares/MetaBot/" on Git
 - Initialize the submodule through the command "git submodule init" and update it with "git submodule update"
-- Go to `METABOT_DIR/MetaBot/` and open MetaBot.sln in Visual Studio 2012. METABOT_DIR is where you cloned or unpacked MetaBot's sources.
+- Go to `METABOT_DIR/MetaBot/` and open `MetaBot.sln` in Visual Studio 2012. `METABOT_DIR` is where you cloned or unpacked MetaBot's sources.
 - On the pop-up message that will appear, change the `Platform toolset` option to `No upgrade` and hit `OK`
 - Make sure all projects will be built with VC++2008 (v90) toolset
 - Set the configuration to 'Release'
 - Hit "build" (Menu Build->Build solultion or hit F7) and wait for some (a lot) time and warnings...
-- At the end, MetaBot.dll is available at MetaBot/Release.
+- At the end, `MetaBot.dll` is available at `METABOT_DIR/MetaBot/Release`.
 
 
 ## Common Problems
