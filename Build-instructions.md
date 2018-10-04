@@ -56,11 +56,8 @@ On Windows 7, the procedure is as follows:
 ### Xelnaga
 - Download Xelnaga's code from [here](https://www.cs.mun.ca/~dchurchill/starcraftaicomp/2015/bots/Xelnaga.zip)
 - Extract the file anywhere.
-- Open the `src` folder and open `Xelnaga.sln` with Visual Studio 2017
-- Click `OK` for a `One-way Upgrade`
-- Go on `Project->Properties`
-- Change `Plataform Toolset` on  the `General` tab to `Visual Studio 2008(v90)`
-- Go on `Build` and click `Build Xelnaga`
+- Open the `src` folder and open `Xelnaga.sln` in Visual C++ 2008 with SP1. If you use a newer version of Visual Studio, make sure to use the `v90` Platform toolset (Accept the 'One-way Upgrade'. Then right click the project -> Properties. Under 'Configuration', select `All Configurations`. Under `General` set the Platform Toolset to `Visual Studio 2008 (v90))`.
+- Build the solution using `Release` configuration.
 - At the end, `Xelnaga.dll` will be available on `Xelnaga/src/Release`
 
 ### Ximp
