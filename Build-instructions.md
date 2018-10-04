@@ -64,16 +64,17 @@ On Windows 7, the procedure is as follows:
 - Download Ximp's code from [here](https://www.cs.mun.ca/~dchurchill/starcraftaicomp/2015/bots/Ximp.zip)
 - Extract the file anywhere.
 - Copy the folder `source/ximp/Ximp` to your `BWAPI_DIR` folder (where you extracted the `BWAPI3.7.4.zip` file).
-- Open `Ximp.sln`inside the folder with Visual C++ 2008 with SP1.
-- Change the configuration to `Release` and hit `build` (or F7).
+- Open `Ximp.sln`inside the folder with Visual C++ 2008 with SP1. If you open with Visual Studio 2017, on the pop-up message that will appear, change the `Platform toolset` option to `No upgrade` and hit `OK`.
+- Make sure the project will be built with VC++2008 (v90) toolset
+- Build the solution using `Release` configuration.
 - In the end, `Ximp.dll` will be available on the `Release` folder.
 
 ## Compiling MetaBot
 - Get MetaBot's code through the command "git clone https://github.com/andertavares/MetaBot/" on Git
 - Initialize the submodule through the command "git submodule init" and update it with "git submodule update"
-- Go to `METABOT_DIR/MetaBot/` and open `MetaBot.sln` in Visual Studio 2012. `METABOT_DIR` is where you cloned or unpacked MetaBot's sources.
+- Go to `METABOT_DIR/MetaBot/` and open `MetaBot.sln` in Visual Studio 2017. `METABOT_DIR` is where you cloned or unpacked MetaBot's sources.
 - On the pop-up message that will appear, change the `Platform toolset` option to `No upgrade` and hit `OK`
-- Make sure all projects will be built with VC++2008 (v90) toolset
+- Make sure the project will be built with VC++2008 (v90) toolset
 - Set the configuration to 'Release'
 - Hit "build" (Menu Build->Build solultion or hit F7) and wait for some (a lot) time and warnings...
 - At the end, `MetaBot.dll` is available at `METABOT_DIR/MetaBot/Release`.
