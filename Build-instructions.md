@@ -60,6 +60,14 @@ On Windows 7, the procedure is as follows:
 - Build the solution using `Release` configuration.
 - At the end, `Xelnaga.dll` will be available on `Xelnaga/src/Release`
 
+### AIUR
+- Download AIUR's code from [here](https://www.cs.mun.ca/~dchurchill/starcraftaicomp/2015/bots/Aiur.zip)
+- Extract the file anywhere.
+- Extract the contents of `Aiur/AIUR-2.2.zip`
+- Enter `AIUR-2.2/` and open `AiurProject.sln`  in Visual C++ 2008 with SP1. If you use a newer version of Visual Studio, make sure to use the `v90` Platform toolset (Accept the 'One-way Upgrade'. Then right click the project -> Properties. Under 'Configuration', select `All Configurations`. Under `General` set the Platform Toolset to `Visual Studio 2008 (v90))`.
+- Build the solution using `Release` configuration.
+- At the end, `Aiur.dll` will be available on `AIUR-2.2/Release`
+
 ### Ximp
 - Download Ximp's code from [here](https://www.cs.mun.ca/~dchurchill/starcraftaicomp/2015/bots/Ximp.zip)
 - Extract the file anywhere.
