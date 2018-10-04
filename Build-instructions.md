@@ -49,7 +49,7 @@ On Windows 7, the procedure is as follows:
 ### Skynet
 - Get Skynet from [here](http://www.cs.mun.ca/~dchurchill/starcraftaicomp/2015/bots/Skynet.zip) and extract it. We'll name the destination directory `SKYNET_DIR`.
 - Go to `SKYNET_DIR/src`. Extract the contents of `Skynet_src.zip` to `SKYNET_DIR/src`. A new directory named `Skynet` should appear. Enter it.
-- Open Skynet.sln in Visual C++ 2008 with SP1.
+- Open Skynet.sln in Visual C++ 2008 with SP1. If you use a newer version of Visual Studio, make sure to use the `v90` Platform toolset (right click the project -> Properties. Under 'Configuration', select `All Configurations`. Under `General` set the Platform Toolset to `Visual Studio 2008 (v90))`.
 - Build the solution using `Competition` configuration.
 - The resulting binary will be located in `SKYNET_DIR/src/Competition/Skynet.dll`.
 
@@ -102,8 +102,8 @@ Try these two choices (#2 seems to be the one that actually worked):
 - Choose the "Individual components" tab
 - Install `Windows Universal CRT SDK` (in portuguese it is `SDK do CRT Universal do Windows`)
 
-2) Reopen the project and select a proper Windows SDK
+2) Reopen the project and select a proper Windows SDK (under Visual Studio 2017)
 - Delete the hidden `.vs` dir inside `METABOT_DIR`
-- Open MetaBot.sln with VS2017
+- Reopen the solution
 - When the "Review solution actions" window appear, select the Windows SDK version as `10.0.[lots-of-numbers]` and the Platform toolset as `No Upgrade`
 
