@@ -75,8 +75,7 @@ On Windows 7, the procedure is as follows:
 - Go to `METABOT_DIR/MetaBot/` and open `MetaBot.sln` in Visual Studio 2017. `METABOT_DIR` is where you cloned or unpacked MetaBot's sources.
 - On the pop-up message that will appear, change the `Platform toolset` option to `No upgrade` and hit `OK`
 - Make sure the project will be built with VC++2008 (v90) toolset
-- Set the configuration to 'Release'
-- Hit "build" (Menu Build->Build solultion or hit F7) and wait for some (a lot) time and warnings...
+- Build the solution using `Release` configuration.
 - At the end, `MetaBot.dll` is available at `METABOT_DIR/MetaBot/Release`.
 
 
