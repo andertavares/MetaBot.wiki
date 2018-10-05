@@ -60,16 +60,20 @@ On Windows 7, the procedure is as follows:
 
 ### Ximp
 - Go to `METABOT_DIR/src/Ximp` and open`Ximp.sln`inside the folder with Visual C++ 2008 with SP1. If you open with Visual Studio 2017, on the pop-up message that will appear, change the `Platform toolset` option to `No upgrade` and hit `OK`.
-- Make sure the project will be built with VC++2008 (v90) toolset
+- Make sure the project will be built with VC++2008 (v90) toolset (right click the project -> Properties. Under 'Configuration', select `All Configurations`. Under `General` set the Platform Toolset to `Visual Studio 2008 (v90))`)
 - Build the solution using `Release` configuration.
 - The resulting binary will be located in `METABOT_DIR/src/Ximp/Release/Ximp.dll`
 
 ### Compiling MetaBot
-- Go to `METABOT_DIR/MetaBot/src/MetaBot` and open `MetaBot.sln` in Visual Studio 2017. `METABOT_DIR` is where you cloned or unpacked MetaBot's sources.
+- Go to `METABOT_DIR/src/MetaBot` and open `MetaBot.sln` in Visual Studio 2017. 
 - On the pop-up message that will appear, change the `Platform toolset` option to `No upgrade` and hit `OK`
-- Make sure the project will be built with VC++2008 (v90) toolset
+- Make sure the project will be built with VC++2008 (v90) toolset (right click the project -> Properties. Under 'Configuration', select `All Configurations`. Under `General` set the Platform Toolset to `Visual Studio 2008 (v90))`)
 - Build the solution using `Release` configuration.
-- The resulting binary will be located in `METABOT_DIR/src/MetaBot/Release/MetaBot.dll`
+- The resulting binary will be located in `METABOT_DIR/src/Release/MetaBot.dll`
+
+### Gathering all DLLs and required resources
+
+[under construction]
 
 
 ## Common Problems
