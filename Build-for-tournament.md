@@ -69,7 +69,7 @@ On Windows 7, the procedure is as follows:
 - On the pop-up message that will appear, change the `Platform toolset` option to `No upgrade` and hit `OK`
 - Make sure the project will be built with VC++2008 (v90) toolset (right click the project -> Properties. Under 'Configuration', select `All Configurations`. Under `General` set the Platform Toolset to `Visual Studio 2008 (v90))`)
 - Build the solution using `Release` configuration.
-- The resulting binary will be located in `METABOT_DIR/src/Release/MetaBot.dll`
+- The resulting binary will be located in `METABOT_DIR/src/MetaBot/Release/MetaBot.dll`
 
 ### Gathering all DLLs and required resources
 
