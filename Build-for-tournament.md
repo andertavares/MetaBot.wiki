@@ -45,7 +45,7 @@ On Windows 7, the procedure is as follows:
 - Set the name and value as indicated (e.g.: name: `BWAPI_DIR` / value: `c:\software\BWAPI3.7.4`)
 
 ## Compiling sub-bots and MetaBot
-- You will need `MetaBot_all-in-one` from [here](https://www.dropbox.com/s/m9lts99fzuo251h/MetaBot_all-in-one.zip?dl=0)
+- You will need `MetaBot_all-in-one.zip` from [here](https://www.dropbox.com/s/m9lts99fzuo251h/MetaBot_all-in-one.zip?dl=0)
 - Download and extract the file. We'll name the destination directory `METABOT_DIR`
 
 ### Skynet
