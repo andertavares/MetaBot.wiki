@@ -44,7 +44,7 @@ On Windows 7, the procedure is as follows:
 - In "System variables" click "New"
 - Set the name and value as indicated (e.g.: name: `BWAPI_DIR` / value: `c:\software\BWAPI3.7.4`)
 
-## Compiling sub-bots
+## Compiling sub-bots and MetaBot
 - You will need `MetaBot_all-in-one` from [here](https://www.dropbox.com/s/m9lts99fzuo251h/MetaBot_all-in-one.zip?dl=0)
 - Download and extract the file. We'll name the destination directory `METABOT_DIR`
 
@@ -64,7 +64,7 @@ On Windows 7, the procedure is as follows:
 - Build the solution using `Release` configuration.
 - The resulting binary will be located in `METABOT_DIR/src/Ximp/Release/Ximp.dll`
 
-## Compiling MetaBot
+### Compiling MetaBot
 - Go to `METABOT_DIR/MetaBot/src/MetaBot` and open `MetaBot.sln` in Visual Studio 2017. `METABOT_DIR` is where you cloned or unpacked MetaBot's sources.
 - On the pop-up message that will appear, change the `Platform toolset` option to `No upgrade` and hit `OK`
 - Make sure the project will be built with VC++2008 (v90) toolset
