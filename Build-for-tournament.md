@@ -45,34 +45,26 @@ On Windows 7, the procedure is as follows:
 - Set the name and value as indicated (e.g.: name: `BWAPI_DIR` / value: `c:\software\BWAPI3.7.4`)
 
 ## Compiling sub-bots
+- You will need `MetaBot_All-in-one pack` from [here](https://www.dropbox.com/s/m9lts99fzuo251h/MetaBot_all-in-one.zip?dl=0)
+- Download and extract the file. We'll name the destination directory `METAPACK_DIR`
 ### Skynet
-- Get Skynet from [here](http://www.cs.mun.ca/~dchurchill/starcraftaicomp/2015/bots/Skynet.zip) and extract it. We'll name the destination directory `SKYNET_DIR`.
-- Go to `SKYNET_DIR/src`. Extract the contents of `Skynet_src.zip` to `SKYNET_DIR/src`. A new directory named `Skynet` should appear. Enter it.
-- Open Skynet.sln in Visual C++ 2008 with SP1. If you use a newer version of Visual Studio, make sure to use the `v90` Platform toolset (right click the project -> Properties. Under 'Configuration', select `All Configurations`. Under `General` set the Platform Toolset to `Visual Studio 2008 (v90))`.
+- Go to `METAPACK_DIR/MetaBot/src/Skynet` and open Skynet.sln in Visual C++ 2008 with SP1. If you use a newer version of Visual Studio, make sure to use the `v90` Platform toolset (right click the project -> Properties. Under 'Configuration', select `All Configurations`. Under `General` set the Platform Toolset to `Visual Studio 2008 (v90))`.
 - Build the solution using `Competition` configuration.
-- The resulting binary will be located in `SKYNET_DIR/src/Competition/Skynet.dll`.
+- The resulting binary will be located in `METAPACK_DIR/MetaBot/src/Skynet/Competition/Skynet.dll`.
 
 ### AIUR
-- Download AIUR's code from [here](https://www.cs.mun.ca/~dchurchill/starcraftaicomp/2015/bots/Aiur.zip)
-- Extract the file anywhere.
-- Extract the contents of `Aiur/AIUR-2.2.zip`
-- Enter `AIUR-2.2/` and open `AiurProject.sln`  in Visual C++ 2008 with SP1. If you use a newer version of Visual Studio, make sure to use the `v90` Platform toolset (Accept the 'One-way Upgrade'. Then right click the project -> Properties. Under 'Configuration', select `All Configurations`. Under `General` set the Platform Toolset to `Visual Studio 2008 (v90))`.
+- Go to `METAPACK_DIR/MetaBot/src/AIUR` and open `AiurProject.sln`  in Visual C++ 2008 with SP1. If you use a newer version of Visual Studio, make sure to use the `v90` Platform toolset (Accept the 'One-way Upgrade'. Then right click the project -> Properties. Under 'Configuration', select `All Configurations`. Under `General` set the Platform Toolset to `Visual Studio 2008 (v90))`.
 - Build the solution using `Release` configuration.
-- At the end, `Aiur.dll` will be available on `AIUR-2.2/Release`
+- At the end, `Aiur.dll` will be available on `METAPACK_DIR/MetaBot/src/AIUR/Release`
 
 ### Ximp
-- Download Ximp's code from [here](https://www.cs.mun.ca/~dchurchill/starcraftaicomp/2015/bots/Ximp.zip)
-- Extract the file anywhere.
-- Copy the folder `source/ximp/Ximp` to your `BWAPI_DIR` folder (where you extracted the `BWAPI3.7.4.zip` file).
-- Open `Ximp.sln`inside the folder with Visual C++ 2008 with SP1. If you open with Visual Studio 2017, on the pop-up message that will appear, change the `Platform toolset` option to `No upgrade` and hit `OK`.
+- Go to `METAPACK_DIR/MetaBot/src/Ximp` and open`Ximp.sln`inside the folder with Visual C++ 2008 with SP1. If you open with Visual Studio 2017, on the pop-up message that will appear, change the `Platform toolset` option to `No upgrade` and hit `OK`.
 - Make sure the project will be built with VC++2008 (v90) toolset
 - Build the solution using `Release` configuration.
 - In the end, `Ximp.dll` will be available on the `Release` folder.
 
 ## Compiling MetaBot
-- Get MetaBot's code through the command "git clone https://github.com/andertavares/MetaBot/" on Git
-- Initialize the submodule through the command "git submodule init" and update it with "git submodule update"
-- Go to `METABOT_DIR/MetaBot/` and open `MetaBot.sln` in Visual Studio 2017. `METABOT_DIR` is where you cloned or unpacked MetaBot's sources.
+- Go to `METAPACK_DIR/MetaBot/src/MetaBot` and open `MetaBot.sln` in Visual Studio 2017. `METABOT_DIR` is where you cloned or unpacked MetaBot's sources.
 - On the pop-up message that will appear, change the `Platform toolset` option to `No upgrade` and hit `OK`
 - Make sure the project will be built with VC++2008 (v90) toolset
 - Build the solution using `Release` configuration.
