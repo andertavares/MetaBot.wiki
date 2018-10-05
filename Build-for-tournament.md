@@ -56,7 +56,7 @@ On Windows 7, the procedure is as follows:
 ### AIUR
 - Go to `METABOT_DIR/src/AIUR` and open `AiurProject.sln`  in Visual C++ 2008 with SP1. If you use a newer version of Visual Studio, make sure to use the `v90` Platform toolset (Accept the 'One-way Upgrade'. Then right click the project -> Properties. Under 'Configuration', select `All Configurations`. Under `General` set the Platform Toolset to `Visual Studio 2008 (v90))`.
 - Build the solution using `Release` configuration.
-- The resulting binary will be located in `METABOT_DIR/src/AIUR/Release/Aiur.dll`
+- The resulting binary will be located in `METABOT_DIR/src/AIUR/Release/AIUR.dll`
 
 ### Ximp
 - Go to `METABOT_DIR/src/Ximp` and open`Ximp.sln`inside the folder with Visual C++ 2008 with SP1. If you open with Visual Studio 2017, on the pop-up message that will appear, change the `Platform toolset` option to `No upgrade` and hit `OK`.
@@ -73,8 +73,12 @@ On Windows 7, the procedure is as follows:
 
 ### Gathering all DLLs and required resources
 
-[under construction]
+- Copy all the DLLs compiled above to your `bwapi-data/AI` directory.
+- Copy `METABOT_DIR/src/MetaBot/config/metabot_config.xml` to your `bwapi-data/AI` directory.
+- Copy `METABOT_DIR/dll/AIUR/learning` to your `bwapi-data/AI` directory.
+- Copy `METABOT_DIR/src/AIUR/directories.txt` to your `bwapi-data` directory (not `bwapi-data/AI`, this time).
 
+You're good to go. Good luck, have fun!
 
 ## Common Problems
 ### "LNK2001: unresolved external symbol[...]"
